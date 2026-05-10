@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mediisha</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="description" content="top menu & navigation" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+
+    <link rel="icon" href="public/images/setting/general/favicon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="public/assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="public/assets/font-awesome/4.5.0/css/font-awesome.min.css" />
+    <link rel="stylesheet" href="public/assets/css/jquery-ui.min.css" />
+    <link rel="stylesheet" href="public/assets/css/fonts.googleapis.com.css" />
+    <link rel="stylesheet" href="public/assets/css/ace.min.css" class="ace-main-stylesheet" id="main-ace-style" />
+    <link rel="stylesheet" href="public/assets/css/ace-skins.min.css" />
+    <link rel="stylesheet" href="public/assets/css/ace-rtl.min.css" />
+    <link rel="stylesheet" href="public/css/custom.css" />
+    <link rel="stylesheet" href="public/assets/css/select2.min.css" />
+    <link rel="stylesheet" href="public/assets/css/nepali.datepicker.v3.7.min.css" />
+    <link rel="stylesheet" href="public/assets/css/jquery-ui.custom.min.css" />
+    <link rel="stylesheet" href="public/assets/css/bootstrap-datepicker3.min.css" />
+    <link rel="stylesheet" href="public/assets/css/toastr.min.css" />
+    <link rel="stylesheet" href="public/summernote/summernote-lite.css" />
+</head>
+
+<body>
+    <div class="container-fluid" style="padding: 1rem;">
+        <form action="#" method="POST" class="form-horizontal" id="validation-form" enctype="multipart/form-data">
+
+            <div class="label label-warning arrowed-in arrowed-right arrowed" style="margin-bottom: 0.5rem;">
+                Findings
+            </div>
+
+          
+            <div class="form-group">
+                <label for="fe_gravida" class="col-sm-2 control-label">Gravida:</label>
+                <div class="col-sm-4">
+                    <input type="text" name="feec" id="fe_gravida" class="form-control">
+                </div>
+
+                <label for="fe_gestation" class="col-sm-2 control-label">Gestation:</label>
+                <div class="col-sm-4">
+                    <input type="text" name="feec" id="fe_gestation" class="form-control">
+                </div>
+            </div>
+
+            
+            <div class="form-group">
+                <label for="fe_indication" class="col-sm-2 control-label">Indication:</label>
+                <div class="col-sm-4">
+                    <input type="text" name="feec" id="fe_indication" class="form-control">
+                </div>
+
+                <label for="fe_situs" class="col-sm-2 control-label">Situs:</label>
+                <div class="col-sm-4">
+                    <input type="text" name="feec" id="fe_situs" class="form-control">
+                </div>
+            </div>
+
+            
+            <div class="form-group">
+                <label for="fe_cardiac_position" class="col-sm-2 control-label">Cardiac Position:</label>
+                <div class="col-sm-4">
+                    <input type="text" name="feec" id="fe_cardiac_position" class="form-control">
+                </div>
+
+                <label for="fe_cardiac_axis" class="col-sm-2 control-label">Cardiac Axis:</label>
+                <div class="col-sm-4">
+                    <input type="text" name="feec" id="fe_cardiac_axis" class="form-control">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="fe_ct_ratio" class="col-sm-2 control-label">Cardio-Thoracic Ratio:</label>
+                <div class="col-sm-4">
+                    <input type="text" name="feec" id="fe_ct_ratio" class="form-control">
+                </div>
+
+                <label for="fe_heart_rate" class="col-sm-2 control-label">Fetal Heart Rate:</label>
+                <div class="col-sm-4">
+                    <input type="text" name="feec" id="fe_heart_rate" class="form-control">
+                </div>
+            </div>
+
+           <br>
+            <div class="form-group">
+                <label for="fe_four_chamber" class="col-sm-2 control-label">Four Chamber View:</label>
+                <div class="col-sm-10">
+                    <textarea name="feec" id="fe_four_chamber" class="summernote"></textarea>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="fe_outflow" class="col-sm-2 control-label">Outflow Tracts:</label>
+                <div class="col-sm-10">
+                    <textarea name="feec" id="fe_outflow" class="summernote"></textarea>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="fe_three_vessel" class="col-sm-2 control-label">Three Vessel View:</label>
+                <div class="col-sm-10">
+                    <textarea name="feec" id="fe_three_vessel" class="summernote"></textarea>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="fe_sagittal" class="col-sm-2 control-label">Sagittal View:</label>
+                <div class="col-sm-10">
+                    <textarea name="feec" id="fe_sagittal" class="summernote"></textarea>
+                </div>
+            </div>
+
+            <div class="label label-warning arrowed-in arrowed-right arrowed"
+                style="margin-bottom: 0.5rem; margin-top: 1rem;">
+                Additional Findings
+            </div>
+
+            <div class="form-group">
+                <label for="fe_cardiac_rhythm" class="col-sm-2 control-label">Cardiac Rhythm:</label>
+                <div class="col-sm-10">
+                    <textarea name="feec" id="fe_cardiac_rhythm" class="summernote"></textarea>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="fe_biventricular" class="col-sm-2 control-label">Good Biventricular Contractility:</label>
+                <div class="col-sm-10">
+                    <textarea name="feec" id="fe_biventricular" class="summernote"></textarea>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="fe_others" class="col-sm-2 control-label">Others:</label>
+                <div class="col-sm-10">
+                    <textarea name="feec" id="fe_others" class="summernote"></textarea>
+                </div>
+            </div>
+
+            <div class="label label-warning arrowed-in arrowed-right arrowed"
+                style="margin-bottom: 0.5rem; margin-top: 1rem;">
+                Conclusion
+            </div>
+
+            <div class="form-group">
+                <label for="fe_conclusion" class="col-sm-2 control-label">Conclusion:</label>
+                <div class="col-sm-10">
+                    <textarea name="feec" id="fe_conclusion" class="summernote"></textarea>
+                </div>
+            </div>
+
+            <div class="label label-warning arrowed-in arrowed-right arrowed"
+                style="margin-bottom: 0.5rem; margin-top: 1rem;">
+                Doctor
+            </div>
+
+            <div class="form-group">
+                <label for="fe_doctor" class="col-sm-2 control-label">Prepared By:</label>
+                <div class="col-sm-4">
+                    <select name="feec" id="fe_doctor" class="form-control">
+                        <option value="">-- Select Doctor --</option>
+                        <option value="1">Dr. Ajeet Kumar Mishra</option>
+                        <option value="2">Dr. Doctor</option>
+                    </select>
+                </div>
+            </div>
+
+            <hr class="hr-8">
+            <input type="submit" value="Save" class="btn btn-success" style="float: right; margin-right: 1.1rem;">
+
+        </form>
+    </div>
+
+    <script src="public/assets/js/jquery-2.1.4.min.js"></script>
+    <script src="public/assets/js/bootstrap.min.js"></script>
+    <script src="public/assets/js/jquery-ui.min.js"></script>
+    <script src="public/assets/js/ace.min.js"></script>
+    <script src="public/assets/js/ace-elements.min.js"></script>
+    <script src="public/assets/js/bootstrap-datepicker.min.js"></script>
+    <script src="public/assets/js/toastr.min.js"></script>
+    <script src="public/assets/js/nepali.datepicker.v3.7.min.js" charset="utf-8"></script>
+    <script src="public/assets/js/select2.min.js"></script>
+    <script src="public/assets/js/ace-extra.min.js"></script>
+    <script src="public/summernote/summernote-lite.js"></script>
+
+    <script>
+        $(function () {
+            $('.summernote').summernote({
+                height: 100,
+                toolbar: [
+                    ['style', ['bold', 'italic', 'underline', 'clear']],
+                    ['font', ['strikethrough']],
+                    ['para', ['ul', 'ol']],
+                    // ['view', ['fullscreen', 'codeview']]
+                ],
+                // placeholder: 'Enter details here...'
+            });
+        });
+    </script>
+</body>
+
+</html>

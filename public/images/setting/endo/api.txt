@@ -1,0 +1,22 @@
+	
+	public function getPatientDetailUsingPatientID(Request $request){
+	
+		$response = [];
+		$response['error'] = false;
+		$response['message'] = "No Patient Found";
+
+		$patientDetails = PatientMain::where('pama_patientid',$request->patient_no)->first();
+		
+		if(!$patientDetails){			
+			$response['error'] = true;		
+		}else{
+			$response['patient_details'] = $patientDetails;		
+			$response['message'] = "Patient Found";
+		}
+		
+		
+
+		// dd($response);
+		
+		return response()->json($response);
+	}

@@ -1,0 +1,113 @@
+{
+    "resourceType": "Claim",
+    "billablePeriod": {
+        "end": "2025-07-20",
+        "start": "2025-07-20"
+    },
+    "created": "2025-07-20",
+    "diagnosis": [
+        {
+            "diagnosisCodeableConcept": {
+                "coding": [
+                    {
+                        "code": "5C70.0"
+                    }
+                ]
+            },
+            "sequence": 1,
+            "type": [
+                {
+                    "text": "icd_0"
+                }
+            ]
+        }
+    ],
+    "enterer": {
+        "reference": "Practitioner\/b4ca7767-0ba8-41f5-8d11-8bccdc0d652e"
+    },
+    "facility": {
+        "reference": "Location\/42722f5c-cdc3-4158-b07e-9855575eb51b"
+    },
+    "id": "4D72D631-8811-451F-BBA8-FB95DCE2D69D",
+    "identifier": [
+        {
+            "type": {
+                "coding": [
+                    {
+                        "code": "MR",
+                        "system": "https:\/\/hl7.org\/fhir\/valueset-identifier-type.html"
+                    }
+                ]
+            },
+            "use": "usual",
+            "value": "314866897"
+        }
+    ],
+    "information": [
+        {
+            "category": {
+                "text": "explanation"
+            },
+            "sequence": 2,
+            "valueString": "F\/U CASE OF DEHYDRATION AND FEVER WITH HYPERNATERMIA."
+        }
+    ],
+    "item": [
+        {
+            "category": {
+                "text": "service"
+            },
+            "quantity": {
+                "value": "1"
+            },
+            "sequence": 1,
+            "service": {
+                "text": "LAB29"
+            },
+            "unitPrice": {
+                "value": "250"
+            }
+        },
+        {
+            "category": {
+                "text": "service"
+            },
+            "quantity": {
+                "value": "1"
+            },
+            "sequence": 2,
+            "service": {
+                "text": "LAB209"
+            },
+            "unitPrice": {
+                "value": "110"
+            }
+        },
+        {
+            "category": {
+                "text": "service"
+            },
+            "quantity": {
+                "value": "1"
+            },
+            "sequence": 3,
+            "service": {
+                "text": "OPD01"
+            },
+            "unitPrice": {
+                "value": "50"
+            }
+        }
+    ],
+    "patient": {
+        "reference": "Patient\/4D72D631-8811-451F-BBA8-FB95DCE2D69D"
+    },
+    "total": {
+        "value": 410
+    },
+    "type": {
+        "text": "R"
+    },
+    "nmc": "20691",
+    "careType": "O"
+}
